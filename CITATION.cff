@@ -12,6 +12,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/YuFeng-Chung/beinan-elevation-correction-rules"
 version: 1.0.0
+doi: 10.5281/zenodo.25276960
 date-released: 2026-12-16
 keywords:
   - orographic precipitation
