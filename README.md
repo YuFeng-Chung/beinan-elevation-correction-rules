@@ -4,7 +4,7 @@ Code, pre-registered criteria and derived results supporting the manuscript
 *"When should daily mountain rainfall be corrected for elevation? Elevation coverage and distance to the nearest higher-elevation gauge in the Beinan River basin, Taiwan"*
 (Chung and Yu, manuscript under review).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25276960.svg)](https://doi.org/10.5281/zenodo.25276960)
+[![DOI](https://zenodo.org/badge/github/1498896128.svg)](https://doi.org/10.5281/zenodo.25276959)
 
 ## What the study does
 
@@ -72,7 +72,7 @@ Code: MIT (see `LICENSE`). Derived results: CC BY 4.0 (see `LICENSE-data.md`), e
 
 ## Citation
 
-See `CITATION.cff`. Archived release: https://doi.org/10.5281/zenodo.25276960. Please cite the article once published. Related dataset of the earlier study: Chung and Liao (2026), https://doi.org/10.5281/zenodo.24917649.
+See `CITATION.cff`. Archived in Zenodo (all versions): https://doi.org/10.5281/zenodo.25276959. Please cite the article once published. Related dataset of the earlier study: Chung and Liao (2026), https://doi.org/10.5281/zenodo.24917649.
 
 ## Funding
 
