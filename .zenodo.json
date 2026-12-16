@@ -1,7 +1,7 @@
 {
   "title": "When should daily mountain rainfall be corrected for elevation? Elevation coverage and distance to the nearest higher-elevation gauge in the Beinan River basin, Taiwan — code and derived results",
   "upload_type": "software",
-  "description": "Analysis code, pre-registered criteria and derived experiment outputs supporting the manuscript of the same title (submitted to Journal of Hydrology: Regional Studies). Third-party rainfall, DEM and TReAD inputs are not redistributed; see docs/DATA_ACCESS.md.",
+  "description": "Analysis code, pre-registered criteria and derived experiment outputs supporting the manuscript of the same title. Third-party rainfall, DEM and TReAD inputs are not redistributed; see docs/DATA_ACCESS.md.",
   "creators": [
     {
       "name": "Chung, Yu-Feng",

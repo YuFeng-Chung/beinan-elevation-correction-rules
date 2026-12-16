@@ -2,7 +2,7 @@
 
 Code, pre-registered criteria and derived results supporting the manuscript
 *"When should daily mountain rainfall be corrected for elevation? Elevation coverage and distance to the nearest higher-elevation gauge in the Beinan River basin, Taiwan"*
-(Chung and Yu, submitted to *Journal of Hydrology: Regional Studies*).
+(Chung and Yu, manuscript under review).
 
 <!-- Add the Zenodo DOI badge here after the first release is archived. -->
 
