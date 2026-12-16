@@ -1,0 +1,190 @@
+{
+  "distance+twi": [
+    "TSWRT",
+    [
+      2.5,
+      [
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ]
+    ]
+  ],
+  "distance+ridge+twi": [
+    "TSWRT",
+    [
+      2.5,
+      [
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ]
+    ]
+  ],
+  "distance+ridge": [
+    "TSWRT",
+    [
+      12,
+      [
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ]
+    ]
+  ],
+  "distance+height+twi": [
+    "TSWRT",
+    [
+      16,
+      [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ]
+    ]
+  ],
+  "distance+height+ridge+twi": [
+    "TSWRT",
+    [
+      12,
+      [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    ]
+  ],
+  "distance+height+ridge": [
+    "TSWRT",
+    [
+      12,
+      [
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ]
+    ]
+  ],
+  "distance+height": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ]
+    ]
+  ],
+  "distance": [
+    "TSWRT",
+    [
+      8,
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  ],
+  "IDW": [
+    "IDW",
+    3
+  ],
+  "Kriging": [
+    "OK",
+    "exponential"
+  ],
+  "distance+twi@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ]
+    ]
+  ],
+  "distance+ridge+twi@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ]
+    ]
+  ],
+  "distance+ridge@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ]
+    ]
+  ],
+  "distance+height+twi@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ]
+    ]
+  ],
+  "distance+height+ridge+twi@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    ]
+  ],
+  "distance+height+ridge@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ]
+    ]
+  ],
+  "distance+height@same_lambda": [
+    "TSWRT",
+    [
+      8,
+      [
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ]
+    ]
+  ]
+}

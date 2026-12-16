@@ -1,0 +1,32 @@
+{
+  "title": "When should daily mountain rainfall be corrected for elevation? Elevation coverage and distance to the nearest higher-elevation gauge in the Beinan River basin, Taiwan — code and derived results",
+  "upload_type": "software",
+  "description": "Analysis code, pre-registered criteria and derived experiment outputs supporting the manuscript of the same title (submitted to Journal of Hydrology: Regional Studies). Third-party rainfall, DEM and TReAD inputs are not redistributed; see docs/DATA_ACCESS.md.",
+  "creators": [
+    {
+      "name": "Chung, Yu-Feng",
+      "affiliation": "National Taitung University",
+      "orcid": "0000-0003-0575-4197"
+    },
+    {
+      "name": "Yu, Tai-Chuan",
+      "affiliation": "National Taitung University"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "orographic precipitation",
+    "rainfall interpolation",
+    "elevation correction",
+    "rain gauge network",
+    "Taiwan"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24917649",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Funded by the National Science and Technology Council, Taiwan (NSTC 115-2221-E-143-009)."
+}

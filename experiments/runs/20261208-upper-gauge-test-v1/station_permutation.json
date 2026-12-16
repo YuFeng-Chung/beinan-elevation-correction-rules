@@ -1,0 +1,9 @@
+{
+  "stations_near": 4,
+  "stations_far": 6,
+  "obs_diff_daily_pct": 2.574606833498273,
+  "perm_p_daily": 0.047619047619047616,
+  "obs_diff_event_pct": 1.584001618812632,
+  "perm_p_event": 0.1,
+  "n_perm": 210
+}

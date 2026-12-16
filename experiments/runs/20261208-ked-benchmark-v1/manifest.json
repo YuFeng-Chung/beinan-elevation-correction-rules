@@ -1,0 +1,11 @@
+{
+  "script": "experiments/check_ked_benchmark.py",
+  "variogram": "exponential",
+  "min_gauges_ked": 4,
+  "calibration": [
+    "2017-01-01",
+    "2023-06-30"
+  ],
+  "reproduction_max_abs_diff_B": 5.684341886080802e-14,
+  "partA_ok_vs_qc_run_max_abs_diff": 4.440892098500626e-16
+}

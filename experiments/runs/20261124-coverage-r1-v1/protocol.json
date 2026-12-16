@@ -1,0 +1,10 @@
+{
+  "years": [2010, 2011, 2012, 2013, 2014],
+  "calibration": ["2017-01-01", "2023-06-30"],
+  "networks": ["no_xiangyang", "no_wulu"],
+  "primary_nearest_gauges": 5,
+  "sensitivity_nearest_gauges": [],
+  "coverage_fallbacks": ["R0", "R1"],
+  "contrast": "Keep R1 equation, calibration dates and daily interpolation weights fixed. Choose five nearest retained gauges. If target DEM is outside their elevation range but within that of all retained gauges, replace the furthest of the five with the nearest retained gauge on the missing side. Otherwise if the retained network cannot bracket the target, use R0 as primary and R1 as sensitivity. The coverage decision is about historical calibration geometry, not daily station availability.",
+  "evaluation": "Re-evaluate paired previously scored years with the original event windows. Verify exact matches with R0/R1 and the original local five predictions. Evaluate annual daily RMSE, event-total RMSE and annual absolute cumulative bias. Compare strict coverage with plain local, global R1 and R0. Treat deterministic fallback to either existing model as a policy outcome."
+}

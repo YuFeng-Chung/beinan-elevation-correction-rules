@@ -1,0 +1,17 @@
+{
+  "script": "experiments/check_rule_switch_application.py",
+  "source": "runs/20261208-upper-gauge-test-v1/scores.csv",
+  "thresholds_km": [
+    12,
+    20
+  ],
+  "period": "2017-01..2023-06",
+  "n_primary_cases": 120,
+  "tradeoff": {
+    "cases_switched_off": 76,
+    "avoided_daily_worsening": 54,
+    "missed_daily_gain": 22,
+    "avoided_event_worsening": 48,
+    "missed_event_gain": 28
+  }
+}

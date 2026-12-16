@@ -1,0 +1,31 @@
+{
+  "stations": 9,
+  "dates": 3653,
+  "candidate_external_stations": 16,
+  "grid_cells": 1705,
+  "ridge_profiles_with_nodata": 1,
+  "input_sha256": {
+    "原始資料/降雨/卑南溪2015-2024降雨.xlsx": "a1d1fe12dc1496fa7f5491c8ff06f1fc29d18bea748664c4e893686d5c54aa6f",
+    "原始資料/測站點位/降雨水利署.csv": "17400dc26ac46a63cc0dd93f482c998c94cce4944913d34cd4e06e2212e56606",
+    "原始資料/不分幅_台灣20MDEM(2020)/全台不分幅121分帶_含4離島(龜山島_綠島_蘭嶼_小琉球).tif": "ca883307ce22423bbfe32ee33a7a599dd1c3669729fa250b7c1bb75e92c90d6d",
+    "../1-2測站不足/analysis/validation/V0_驗證站清單.csv": "4ce8b54f00d85ca77a973423ffaaea673e96d9e5b9fc481cf7a384bdca39b2a0",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0S760_紅石_逐日_主要要素.csv": "98fb19855e88289954d6a95d698862c70082e4cc70f8d1da4dc106e39f7c05dc",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C1S670_摩天_逐日_主要要素.csv": "a33eade234ee0fd93433797347e7a3c3613b50f0040f103355b56089a765a29c",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C1V190_南天池_逐日_主要要素.csv": "e57882dcc62212c4f5bec6caaecda9a31e476d7e5164c729f94964f4cd9470c0",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C1SA50_利嘉林道_逐日_主要要素.csv": "26197066ba1b2a69ceea2e7fa3ae0c00f0494af6e90207f174d26696c8015b36",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/下馬_C1S660+C0S660_合併_逐日雨量.csv": "70fa9bd337e92550e1eb672a4571666caee9bc09d55c68c5768ca6c68fd67f75",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0S710_鹿野_逐日_主要要素.csv": "fb98bb9ff7bb5d668f9bd74d16cda90aa078adc67cb92f62d85f0dea37cf2a8c",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0S890_關山_逐日_主要要素.csv": "48119758392e0ed60b03a50be4b3c1caf30cd5edc91311e7aa6d31a4e46ca796",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0SA40_瑞和_逐日_主要要素.csv": "d0aa707c231ec269ae52933724b98d9e2603ee153bc67262db8d2f7ef3df625f",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0SA10_檳榔四格山_逐日_主要要素.csv": "80fea2e8b5df371a238c27b9ca33c3b3e9ff718ef5884edff1d9dcee49560542",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/82S580_茶改東部分場_逐日_主要要素.csv": "a3426468b05b726511fcbaa4b531e2eabae2f21c5fea09e3cc1fead0bd30cdd1",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/72S200_東改班鳩分場_逐日_主要要素.csv": "0dda012037cf55eb5cf3eee4fb41c7ac459c82d98b4a35c1e3a4faa34bed5464",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/72S590_東改賓朗果園_逐日_主要要素.csv": "43f651656eadcfe0c70818ee937c57e6e2fb6bc52614e3bfb83135b71b76c3d4",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0S740_池上_逐日_主要要素.csv": "19e4de13046ac5e1b03dea03d134e4734ec484a0c16b6640aebec61be35d7c5f",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C1S860_利嘉_逐日_主要要素.csv": "9ac4e9ff123055a7c1e1109bc148f29a4de1c7fdcc12ffa2a999c1d49598096e",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C1S850_豐南_逐日_主要要素.csv": "234c3c1cad051ba148f5eadcdfaac960c57e782f8c0748a256dbbc902c018263",
+    "../1-2測站不足/RawData/外部資料_氣象署CODiS_20261121/逐日_主要要素/C0S950_七塊厝_逐日_主要要素.csv": "e1dafd52d8983e6d01965fd3fb0c24b79600d5dad3b317194315a71a6118ce39",
+    "../1-2測站不足/RawData/RawData(claude整理)/gis/Shapes/subs1.shp": "ebc715fbadcbd68785796d92f7280794532111bbf195e763beb11407f6d046f4",
+    "../1-2測站不足/RawData/RawData(claude整理)/gis/Shapes/subs1.prj": "965ff1944a351a4efd89e44727d08355708ca7e1826e97f47cb85f112b9d251c"
+  }
+}

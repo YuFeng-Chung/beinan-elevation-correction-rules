@@ -1,0 +1,43 @@
+{
+  "hypothesis": "Within elevation support, R1 (vs R0) and KED (vs OK) improve when the upper gauge is <=12 km away and fail when >20 km.",
+  "formed_from": "experiments/runs/20261208-elevation-support-synthesis-v1 (紅石, 紅葉山, 摩天, source LOSOCV, 82S580, 72S200)",
+  "test_stations": "external candidates in 20261123-exploratory-v2 excluding 紅石、摩天、紅葉山、南天池、茶改東部分場、東改班鳩分場; 利嘉林道 sensitivity only (used in earlier R1 attribution)",
+  "prior_exposure": "These stations were scored in the first-round method comparison (2017-2023/6), but never used to form or tune this hypothesis.",
+  "period": [
+    "2017-01-01",
+    "2023-06-30"
+  ],
+  "networks": {
+    "all_9": [],
+    "without_wulu": [
+      "霧鹿"
+    ],
+    "without_xiangyang": [
+      "向陽(2)"
+    ]
+  },
+  "families": {
+    "R1_IDW": "IDW R1 vs R0 (v2 predictions)",
+    "R1_OK": "OK R1 vs R0 (v2)",
+    "R1_distance": "TSWRT(=pure distance) R1 vs R0 (v2)",
+    "KED_vs_OK": "KED elevation drift vs v2 OK R0; residual exponential variogram fitted on sources over the period; <4 gauges -> OK"
+  },
+  "metrics": [
+    "daily RMSE %change",
+    "event-total RMSE %change (source events: >=2 core gauges >=1 mm, bridge 1 day, >=5 reporting, core excludes 向陽(2)/霧鹿; complete events only)",
+    "abs cumulative bias change (pp)"
+  ],
+  "groups": {
+    "near": "upper_km <= 12",
+    "middle": "12 < upper_km <= 20 (reported, not in test)",
+    "far": "upper_km > 20"
+  },
+  "criteria (each reported pass/fail; hypothesis supported if C1-C4 all pass for pooled primary cases)": {
+    "C1": "median daily RMSE %change: near < far",
+    "C2": "share of cases with daily RMSE improved: near > far",
+    "C3": "median event RMSE %change: near < far",
+    "C4": "Spearman(upper_km, daily RMSE %change) > 0 over supported primary cases",
+    "C5 (secondary)": "median abs-bias change: near < far"
+  },
+  "caveat": "Test targets are mostly low/mid elevation (200-800 m); effects may be small."
+}

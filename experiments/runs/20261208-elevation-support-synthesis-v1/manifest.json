@@ -1,0 +1,10 @@
+{
+  "script": "experiments/check_elevation_support_synthesis.py",
+  "n_cases": 112,
+  "n_primary": 95,
+  "support_rule": "target DEM elevation within [min,max] of retained gauges for that case",
+  "spearman_extrap_vs_pct_unsupported": {
+    "daily": 0.17654984837098447,
+    "bias": 0.08474392721807256
+  }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+desktop.ini
+# restricted inputs and large intermediate outputs (not redistributed)
+原始資料/
+RawData/
+*.npz
+*daily*.csv
+*daily*.csv.gz
+*_by_target.csv.gz
+experiments/runs/20261123-exploratory-v2/rain_analysis_mm.csv
+experiments/runs/20261123-exploratory-v2/pilot_xiangyang_R0.csv
+experiments/runs/20261123-exploratory-v2/independent_strata.csv

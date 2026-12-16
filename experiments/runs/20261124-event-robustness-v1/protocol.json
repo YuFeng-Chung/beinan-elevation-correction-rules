@@ -1,0 +1,15 @@
+{
+  "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014],
+  "targets": ["摩天", "紅石", "紅葉山"],
+  "networks": ["no_wulu", "no_xiangyang"],
+  "main_contrast": ["r0", "r1"],
+  "policy_sensitivity": ["local_5", "coverage_r0"],
+  "metrics": ["daily_rmse", "event_rmse", "annual_abs_bias"],
+  "block_definition": "Use the pre-existing primary source-defined event windows. Treat contiguous intervals outside those windows as separate blocks. Blocks do not cross calendar years.",
+  "weights": "For a given year, use one shared block sample across all targets, methods and variants. Sample the original number of blocks with replacement within each year; use each year's metric equally in the multi-year mean.",
+  "event_support": "Only complete observed events enter event RMSE; all paired daily records enter daily RMSE and annual bias. Drop-incomplete events remain whole blocks for daily and bias metrics.",
+  "leave_one_out": "Remove one source-defined event at a time, retain all other intervals, and compare both the affected year's delta and the equal-year average.",
+  "replications": 5000,
+  "seed": 20261124,
+  "intervals": "2.5th to 97.5th bootstrap percentiles, conditional on years, source event definition and fixed model; no across-site or across-year population inference."
+}

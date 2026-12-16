@@ -1,0 +1,9 @@
+{
+  "years": [2010, 2011, 2012, 2013, 2014],
+  "calibration": ["2017-01-01", "2023-06-30"],
+  "networks": ["no_xiangyang", "no_wulu"],
+  "primary_nearest_gauges": 5,
+  "sensitivity_nearest_gauges": [4, 6],
+  "contrast": "Use the same R1 equation, common calibration dates and unchanged daily interpolation weights. Fit only the target's k nearest retained WRA gauges for the local slope; fit all retained WRA gauges for the global slope. Target CODiS observations never used to fit. No changes to same-day input stations.",
+  "evaluation": "Re-evaluate paired, previously scored years. Reuse primary event windows from experiment 25. Compare annual daily RMSE, absolute cumulative bias, and event-total RMSE with the global R1 and R0. Each station and year stays separate; bracket sensitivity to k without selecting k on evaluation data."
+}

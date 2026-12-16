@@ -1,0 +1,66 @@
+{
+  "pdf_sha256": "860a431ffcc62cbe18fa4cdada70a8e54d8d702aa43a34eeb8e94983b85f1a3c",
+  "stations": {
+    "2200P002": {
+      "page": 243,
+      "annual_mm": 1530.0,
+      "wet_days": 132,
+      "max_day_mm": 94.0,
+      "missing_days": 0
+    },
+    "2200P033": {
+      "page": 244,
+      "annual_mm": 1460.0,
+      "wet_days": 113,
+      "max_day_mm": 168.0,
+      "missing_days": 0
+    },
+    "2200P043": {
+      "page": 245,
+      "annual_mm": 1653.0,
+      "wet_days": 129,
+      "max_day_mm": 154.0,
+      "missing_days": 0
+    },
+    "2200P044": {
+      "page": 246,
+      "annual_mm": 3582.0,
+      "wet_days": 187,
+      "max_day_mm": 263.0,
+      "missing_days": 0
+    },
+    "2200P046": {
+      "page": 247,
+      "annual_mm": 1629.0,
+      "wet_days": 118,
+      "max_day_mm": 189.0,
+      "missing_days": 0
+    },
+    "2200P049": {
+      "page": 248,
+      "annual_mm": 1282.0,
+      "wet_days": 110,
+      "max_day_mm": 90.0,
+      "missing_days": 0
+    },
+    "2200P053": {
+      "page": 249,
+      "annual_mm": 1520.0,
+      "wet_days": 103,
+      "max_day_mm": 174.0,
+      "missing_days": 0
+    },
+    "2200P057": {
+      "page": 250,
+      "annual_mm": null,
+      "wet_days": null,
+      "max_day_mm": null,
+      "missing_days": 366,
+      "quality": "all_zero_no_annual_summary"
+    },
+    "2200P058": {
+      "page": null,
+      "missing_days": 366
+    }
+  }
+}

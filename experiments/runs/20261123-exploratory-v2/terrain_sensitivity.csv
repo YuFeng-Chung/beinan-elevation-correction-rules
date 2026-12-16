@@ -1,0 +1,4 @@
+point_twi,ridge_threshold_m,srmse
+False,50,8.231338418343336
+False,200,8.231338418343336
+True,100,8.231338418343336

@@ -1,0 +1,6 @@
+{
+  "id": "A1",
+  "written": "2026-12-08, before any score was computed",
+  "reason": "v2 independent_daily stores R1 only for TSWRT (pure distance); IDW/OK R1 absent.",
+  "change": "R1_IDW and R1_OK recomputed in this script with the paper's R1 equation (run_1208 fit_amplitude/amplitude_factors, pairwise log-mean ratio vs elevation difference over the period, IDW p=3 as selected in v2, OK exponential variogram fitted on retained sources over the period). R1_distance keeps v2 stored predictions. KED fallback = recomputed OK R0. Groups, metrics and criteria unchanged."
+}

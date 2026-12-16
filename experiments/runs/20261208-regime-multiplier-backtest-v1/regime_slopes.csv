@@ -1,0 +1,17 @@
+network,regime,b_per_km
+no_wulu,global,0.2993175403466196
+no_wulu,NE_monsoon,0.29251349007713
+no_wulu,Other,0.35699705566601114
+no_wulu,Meiyu,0.4022832266756596
+no_wulu,Summer_light,0.480576118240587
+no_wulu,Summer_heavy,-0.06400087863041551
+no_wulu,Typhoon,0.19411620277482264
+no_wulu,Typhoon_after,0.2251398581176207
+no_xiangyang,global,-0.11388631101750406
+no_xiangyang,NE_monsoon,-0.12794234006302752
+no_xiangyang,Other,-0.6807087479973235
+no_xiangyang,Meiyu,-0.17243956313427303
+no_xiangyang,Summer_light,0.034601410256264085
+no_xiangyang,Summer_heavy,-0.7348845446855549
+no_xiangyang,Typhoon,0.351070734860054
+no_xiangyang,Typhoon_after,0.2698527613886516

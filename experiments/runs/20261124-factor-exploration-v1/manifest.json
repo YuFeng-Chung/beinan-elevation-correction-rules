@@ -1,0 +1,45 @@
+{
+  "development_window": [
+    "2017-01-01",
+    "2023-06-30"
+  ],
+  "calibration": "source station LOSOCV",
+  "external_assessment": "previously scored development window only; exploratory",
+  "source_input_snapshot": "experiments/runs/20261123-exploratory-v2",
+  "masks": 46,
+  "amplitude_masks": 10,
+  "lambda_grid": [
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "robust_recipe": "Huber log-ratio residual scale 0.15, fixed before fit",
+  "seasonal_months": {
+    "wet": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "dry": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "ridge_profiles_with_nodata": 2
+}

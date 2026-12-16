@@ -1,0 +1,30 @@
+{
+  "years": [
+    2008,
+    2009
+  ],
+  "calibration": [
+    "2017-01-01",
+    "2023-06-30"
+  ],
+  "networks": [
+    "no_xiangyang",
+    "no_wulu"
+  ],
+  "primary_nearest_gauges": 5,
+  "sensitivity_nearest_gauges": [],
+  "coverage_fallbacks": [
+    "R0",
+    "R1"
+  ],
+  "contrast": "Keep R1 equation, calibration dates and daily interpolation weights fixed. Choose five nearest retained gauges. If target DEM is outside their elevation range but within that of all retained gauges, replace the furthest of the five with the nearest retained gauge on the missing side. Otherwise if the retained network cannot bracket the target, use R0 as primary and R1 as sensitivity. The coverage decision is about historical calibration geometry, not daily station availability.",
+  "evaluation": "Previously unscored years 2008 and 2009, same target sites, equations, calibration and coverage rule as experiment 27. Score annual daily RMSE, absolute cumulative bias and event-total RMSE. Events apply the source-only primary rule from experiment 25.",
+  "new_yearbook_holdout": true,
+  "yearbook_urls": {
+    "2008": "https://gweb.wra.gov.tw/wrhygis/ebooks/ebook/ebook/hyb2008/1-%E7%AC%AC%E4%B8%80%E9%83%A8%E4%BB%BD-%E9%9B%A8%E9%87%8F/2008%E9%9B%A8%E9%87%8F.pdf",
+    "2009": "https://gweb.wra.gov.tw/wrhygis/ebooks/ebook/ebook/hyb2009/1-%E7%AC%AC%E4%B8%80%E9%83%A8%E4%BB%BD-%E9%9B%A8%E9%87%8F/2009%E9%9B%A8%E9%87%8F.pdf"
+  },
+  "unlisted_stations": [
+    "2200P058"
+  ]
+}

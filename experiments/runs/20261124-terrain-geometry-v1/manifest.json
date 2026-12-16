@@ -1,0 +1,26 @@
+{
+  "period": [
+    "2017-01-01",
+    "2023-06-30"
+  ],
+  "assessment": "Exploratory, previously scored dates",
+  "base": [
+    "local_radius",
+    [
+      4.0,
+      0.0,
+      2
+    ]
+  ],
+  "positive_penalty_strengths": [
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "network_configurations": 46,
+  "continuous_ridge": "DEM profile height above higher endpoint / 500 m; cap 3",
+  "angle": "log(1 + sum of fourth powers of positive cosine of angle between source directions))",
+  "ridge_profiles_with_nodata": 2
+}
