@@ -11,9 +11,9 @@ authors:
     affiliation: "Department of Green Energy and Information Technology, National Taitung University, Taiwan"
 license: MIT
 repository-code: "https://github.com/YuFeng-Chung/beinan-elevation-correction-rules"
-version: 1.0.0
+version: 1.0.1
 doi: 10.5281/zenodo.25276959
-date-released: 2026-12-16
+date-released: 2026-12-18
 keywords:
   - orographic precipitation
   - rainfall interpolation
