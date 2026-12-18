@@ -43,7 +43,7 @@ def disk_tpi(z, res, radius_m=5000.0):
 
 
 def save(fig, zh_name, en_name):
-    fig.savefig(OUT / (f'{zh_name}.png' if ZH else f'{en_name}.png'), bbox_inches='tight'); plt.close(fig)
+    fig.savefig(OUT / (f'{zh_name}.png' if ZH else f'{en_name}.png'), bbox_inches='tight'); fig.savefig(OUT / (f'{zh_name}.pdf' if ZH else f'{en_name}.pdf'), bbox_inches='tight'); plt.close(fig)
     print('saved', zh_name if ZH else en_name)
 
 
@@ -317,37 +317,38 @@ def fig11():
     ax.axhline(0, color='#191919', lw=0.8); ax.axvspan(12, 20, color='#f2f2f2', zorder=0)
     ax.set_xlabel(L('上方站距離（km）', 'Distance to the nearest higher-elevation gauge, D (km)'))
     ax.set_ylabel(L('逐日 RMSE 變化中位數（%）', 'Median change in daily RMSE (%)'))
-    ax.text(0.02, 0.95, L(f'站層級排列檢定 p = {pm["perm_p_daily"]:.3f}（逐日）', f'Station-level permutation p = {pm["perm_p_daily"]:.3f} (daily)'), transform=ax.transAxes, fontsize=7.5, va='top')
+    ax.text(0.02, 0.95, L(f'站層級排列檢定 p = {pm["perm_p_daily"]:.3f}（逐日）', f'Gauge-level permutation p = {pm["perm_p_daily"]:.3f} (daily)'), transform=ax.transAxes, fontsize=7.5, va='top')
     ax.legend(frameon=False, fontsize=7.5, loc='lower right')
     save(fig, 'Fig11_上方站距離獨立檢驗', 'Fig11_upper_gauge_independent_test')
 
 
 def fig12():
+    # 2026-12-18: larger fonts and group headers placed inside the first panel, so the figure stays legible at 6 in width.
     b = pd.read_csv(RUNS / '20261124-event-robustness-v1/bootstrap_intervals.csv'); b = b[b.method == 'distance']
     rows = [(n, t) for n in ['no_wulu', 'no_xiangyang'] for t in ['摩天', '紅石', '紅葉山']]
     mets = [('daily_rmse', L('逐日 RMSE（mm/day）', 'Daily RMSE (mm/day)')), ('event_rmse', L('事件 RMSE（mm/場）', 'Event-total RMSE (mm/event)')),
             ('annual_abs_bias', L('全年絕對偏差（百分點）', 'Annual cumulative |bias| (pp)'))]
     con = [('r1_vs_r0', L('高程倍率 − 不加倍率', 'Multiplier − R0'), C[0], 'o'), ('coverage_vs_local', L('涵蓋防護 − 未防護局部倍率', 'Local multiplier: guarded − unguarded'), C[1], 's')]
     YP = [1, 2, 3, 5, 6, 7]  # 0 and 4 hold the group headers
-    fig, axs = plt.subplots(1, 3, figsize=(7.6, 3.8), sharey=True)
+    FS = 9.5
+    fig, axs = plt.subplots(1, 3, figsize=(7.4, 4.4), sharey=True)
     for ax, (m, ml) in zip(axs, mets):
         for j, (cn, cl, col, mk) in enumerate(con):
             for i, (n, t) in enumerate(rows):
                 r = b[(b.network == n) & (b.target == t) & (b.contrast == cn) & (b.metric == m)]
                 if r.empty: continue
-                y = YP[i] + (j - 0.5) * 0.25; r = r.iloc[0]
-                ax.plot([r.lower_95, r.upper_95], [y, y], color=col, lw=1.4, zorder=3)
-                ax.scatter(r.difference, y, s=22, color=col, marker=mk, edgecolor='white', linewidth=0.5, zorder=4, label=cl if i == 0 else None)
-        ax.axvline(0, color='#191919', lw=0.8); ax.set_title(ml, fontsize=8.5); ax.grid(axis='y', visible=False)
-        ax.axhline(3.6, color='#cccccc', lw=0.6)
+                y = YP[i] + (j - 0.5) * 0.3; r = r.iloc[0]
+                ax.plot([r.lower_95, r.upper_95], [y, y], color=col, lw=1.6, zorder=3)
+                ax.scatter(r.difference, y, s=30, color=col, marker=mk, edgecolor='white', linewidth=0.5, zorder=4, label=cl if i == 0 else None)
+        ax.axvline(0, color='#191919', lw=0.8); ax.set_title(ml, fontsize=FS); ax.grid(axis='y', visible=False)
+        ax.axhline(3.6, color='#cccccc', lw=0.6); ax.tick_params(axis='x', labelsize=FS - 1)
     upk = {'摩天': 6.9, '紅石': 24.5, '紅葉山': 36.8}
-    labs = [S(t) + (L(f'（上方站 {upk[t]} km）', f' (D = {upk[t]} km)') if n == 'no_wulu' else '') for n, t in rows]
-    axs[0].set_yticks(YP, labs, fontsize=7.5); axs[0].set_ylim(7.6, -0.6)
-    import matplotlib.transforms as mtrans
-    tr = mtrans.blended_transform_factory(axs[0].transAxes, axs[0].transData)
+    labs = [S(t) + (L(f'（上方站 {upk[t]} km）', f'\n(D = {upk[t]} km)') if n == 'no_wulu' else '') for n, t in rows]
+    axs[0].set_yticks(YP, labs, fontsize=FS - 0.5); axs[0].set_ylim(7.6, -0.6)
     for yy, txt in [(0, L('缺霧鹿：有涵蓋', 'Without Wulu: covered')), (4, L('缺向陽(2)：無涵蓋', 'Without Xiangyang(2): not covered'))]:
-        axs[0].text(-0.03, yy, txt, transform=tr, ha='right', va='center', fontsize=8, fontweight='bold')
-    h, l = axs[0].get_legend_handles_labels(); fig.legend(h, l, frameon=False, fontsize=7.5, ncol=2, loc='upper center', bbox_to_anchor=(0.5, 1.06))
+        axs[0].annotate(txt, xy=(0, yy), xycoords=('figure fraction', 'data'), ha='left', va='center', fontsize=FS, fontweight='bold',
+                        bbox=dict(facecolor='white', edgecolor='none', pad=1.0), zorder=10)
+    h, l = axs[0].get_legend_handles_labels(); fig.legend(h, l, frameon=False, fontsize=FS, ncol=2, loc='upper center', bbox_to_anchor=(0.5, 1.06))
     save(fig, 'Fig12_涵蓋防護與重抽樣區間', 'Fig12_guard_rule_bootstrap')
 
 
@@ -416,7 +417,7 @@ def fig13():
     hd = [Patch(color=C[2], alpha=0.75, label=L('可試用：上方站 ≤12 km', 'Low risk: D ≤ 12 km')),
           Patch(color=C[3], alpha=0.75, label=L('過渡區：上方站 12–20 km', 'Transitional: D = 12–20 km')),
           Patch(color=C[7], alpha=0.75, label=L('高風險：上方站 >20 km 或無上方站', 'High risk: D > 20 km or no higher-elevation gauge')),
-          Patch(facecolor='none', edgecolor='#191919', hatch='////', label=L('脊頂（TPI5 ≥ 400 m）：需實測', 'Ridge-top site (TPI5 ≥ 400 m): needs a gauge'))]
+          Patch(facecolor='none', edgecolor='#191919', hatch='////', label=L('脊頂（TPI5 ≥ 400 m）：需現地查核', 'Ridge-top site (TPI$_5$ ≥ 400 m): verify in field'))]
     fig.subplots_adjust(top=0.84, wspace=0.08)
     fig.legend(handles=hd, frameon=False, fontsize=7.5, ncol=2, loc='upper center', bbox_to_anchor=(0.5, 0.99))
     out = RUNS / '20261211-failure-map-disk-v1'; out.mkdir(exist_ok=True); pd.DataFrame(rows).to_csv(out / 'area_fractions.csv', index=False)
